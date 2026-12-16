@@ -1,0 +1,16 @@
+{
+  "N": 502500,
+  "prop_colisao_base": 0.18578553900793232,
+  "reducao_media_v_impacto_kmh": 18.81614651151588,
+  "reducao_media_dv_impacto_kmh": 17.279304014849316,
+  "taxa_colisao_evitada": 0.818257987183813,
+  "v_impacto_medio_base_kmh": 21.127771258983483,
+  "parametros_simulador": {
+    "A_LIDER": -6.0,
+    "T_REACAO": 1.0,
+    "TTC_AEB": 1.5,
+    "A_AEB": -8.0,
+    "ATRASO_AEB": 0.2,
+    "DT": 0.01
+  }
+}
