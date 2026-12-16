@@ -1,0 +1,22 @@
+Replicação da Figura 3 de Imberg et al. (2025) — 17/11/2026
+
+O que foi rodado: o script dos autores "Replication of Figure 3.R" (pasta ActiveSampling-main),
+com 500 repetições, em R 4.3.3. Duração: 36 minutos.
+
+Arquivos:
+  fig3_tcc.R                         script dos autores com 2 adaptações (ver abaixo)
+  Replicacao_Figura3_TCC_500reps.rds resultados (eRMSE por método, cenário e n)
+  Replicacao_Figura3_TCC_500reps.png figura no formato original dos autores
+  plot_fig3_pt.R / fig3_replicada_pt.png  mesma figura com rótulos em português (usada no TCC)
+  log_execucao.txt                   saída do R
+
+Adaptações (não afetam os métodos da Figura 3):
+  1. O pacote mboost não foi carregado (só é usado para gradient boosting, fora desta figura).
+  2. BSDA::tsum.test (teste t de Welch a partir de médias e desvios, usado só para os asteriscos)
+     foi reimplementado em R base.
+  O número de repetições pode ser mudado pela variável de ambiente NREPS.
+
+Para rodar de novo: copie fig3_tcc.R para a pasta ActiveSampling-main e, dentro dela,
+  Rscript fig3_tcc.R
+Para refazer a figura em português:
+  Rscript plot_fig3_pt.R "Replication of main results/Replicacao_Figura3_TCC_500reps.rds" fig3_replicada_pt.png

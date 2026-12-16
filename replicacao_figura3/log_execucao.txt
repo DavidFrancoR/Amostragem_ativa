@@ -1,0 +1,8 @@
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 283383 15.2     664391 35.5   451457 24.2
+Vcells 487067  3.8    8388608 64.0  1814416 13.9
+[1] "Running replication simulation for Figure 3. Estimated computation time 20\342\200\22360 minutes."
+Warning messages:
+1: In pt(abs(p.t), df = residual.df, lower.tail = FALSE) : NaNs produced
+2: In pt(abs(p.t), df = residual.df, lower.tail = FALSE) : NaNs produced
+[1] "Done!"
